@@ -1,0 +1,13 @@
+# Manipulação de dados
+pandas==2.2.3
+numpy==2.1.2
+
+# Visualização
+matplotlib==3.9.2
+tqdm==4.66.5
+
+# Machine Learning
+scikit-learn==1.5.2
+
+# Banco de dados Neo4j
+neo4j==5.26.0
